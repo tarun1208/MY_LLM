@@ -145,7 +145,23 @@ LLM/
 
 ---
 
-## 💡 Notes
+## � GitHub deployment
+
+This project includes a GitHub Actions workflow that builds the app and deploys `dist/` to GitHub Pages whenever `main` is updated.
+
+### Deployment setup
+
+1. Add a repository secret named `VITE_GEMINI_API_KEY` in GitHub Settings > Secrets > Actions.
+2. Push changes to the `main` branch.
+3. GitHub Actions will build the app and publish it automatically.
+
+### Important note
+
+Because this app currently uses a frontend API key, the key is exposed at build time in the generated static bundle. For production use, move the Gemini API call behind a secure backend proxy instead of using a direct browser key.
+
+---
+
+## �💡 Notes
 
 - The app no longer includes microphone recording in the UI.
 - Chat history is browser-local; it does not sync across devices unless a chat is shared.
