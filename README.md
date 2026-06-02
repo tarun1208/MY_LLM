@@ -147,13 +147,13 @@ LLM/
 
 ## � GitHub deployment
 
-This project includes a GitHub Actions workflow that builds the app and deploys `dist/` to GitHub Pages whenever `main` is updated.
+This project includes a GitHub Actions workflow that builds the app and deploys the generated `dist/` folder to the `gh-pages` branch whenever `main` is updated.
 
 ### Deployment setup
 
-1. Add a repository secret named `VITE_GEMINI_API_KEY` in GitHub Settings > Secrets > Actions.
+1. Add a repository secret named `VITE_GEMINI_API_KEY` in GitHub Settings > Secrets and variables > Actions.
 2. Push changes to the `main` branch.
-3. GitHub Actions will build the app and publish it automatically.
+3. GitHub Actions will build the app and publish it automatically to the `gh-pages` branch.
 
 ### Important note
 
